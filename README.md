@@ -18,16 +18,6 @@
 
 ---
 
-### 🧠 Stack
+![GitHub Stats](https://github-stats-xi-six.vercel.app/api/stats?user=76cb&theme=dark)
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="Linux" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="30" alt="Bash" />
-</div>
-
-[![GitHub Stats](https://gh-readme-profile.vercel.app/api?username=76cb)](https://github.com/76cb/github-readme-profile)
+![Top Repositories](https://github-stats-xi-six.vercel.app/api/top-repos?user=76cb&theme=dark)
